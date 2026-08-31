@@ -1,0 +1,32 @@
+Package: sealReport
+Type: Package
+Title: Tools for Yearly Seal Health Report at SMNH
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Martin", "Sköld",
+      email = "martin.skold@nrm.se",
+      role = c("aut", "cre")
+    )
+  )
+Description: Tools for producing the yearly seal health report at SMNH.
+License: file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 3.5)
+Imports:
+    broom,
+    dplyr,
+    ggplot2,
+    ggspatial,
+    glue,
+    janitor,
+    mgcv,
+    rnaturalearth,
+    readxl,
+    scales,
+    sf,
+    stringr,
+    tidyr
+RoxygenNote: 7.3.3
